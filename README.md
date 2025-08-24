@@ -31,11 +31,11 @@ This project simulates a simplified, read-only CD-ROM file system inspired by Se
 
 ### Create Filesystem Image
 ```sh
-makeFileSystem 4 mySystem.dat /ysa/start
+makeFileSystem 4 mySystem.dat /sefa/start
 ```
 - `4`: Block size in KB (e.g., 4KB)
 - `mySystem.dat`: Output file system image
-- `/ysa/start`: Source Linux directory
+- `/sefa/start`: Source Linux directory
 
 ### List Directory Contents
 ```sh
